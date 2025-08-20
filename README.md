@@ -1,5 +1,8 @@
 # Retail Analytics Project
 
+Ссылка на набор данных из Kaggle:
+**https://www.kaggle.com/datasets/mohammadtalib786/retail-sales-dataset/data**
+
 Персональный проект по продуктовой аналитике.  
 Используются данные интернет-магазина для анализа поведения пользователей и расчёта продуктовых метрик.
 
